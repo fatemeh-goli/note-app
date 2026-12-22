@@ -1,0 +1,233 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #E4EEEA;
+}
+
+#note-input-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+
+#title-note {
+    font-size: 40px;
+    color: #1C2541;
+}
+
+#note-input {
+    width: 500px;
+    padding: 8px;
+    margin-top: 12px;
+    border-radius: 5px;
+    border: 2px solid #3A506B;
+}
+
+#note-input::placeholder {
+    font-size: 14px;
+}
+
+#note-input:focus {
+    outline: 2px solid #1C2541;
+    outline-offset: 1px;
+}
+
+#color-options {
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    gap: 5px;
+    margin-left: -230px;
+    margin-top: 6px;
+}
+
+.note-color {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: aquamarine;
+    cursor: pointer;
+}
+
+.note-color:nth-child(1) {
+    border: 2px solid #FFFCFB;
+}
+
+.note-color:nth-child(2) {
+    border: 2px solid #E6D8C3;
+}
+
+.note-color:nth-child(3) {
+    border: 2px solid #F8F7BA;
+}
+
+.note-color:nth-child(4) {
+    border: 2px solid #C0C9EE;
+}
+
+.note-color:nth-child(5) {
+    border: 2px solid #A8F1FF;
+}
+
+.note-color:nth-child(6) {
+    border: 2px solid #FF8882;
+}
+
+.note-color:nth-child(7) {
+    border: 2px solid #9cd0d2;
+}
+
+.note-color:nth-child(8) {
+    border: 2px solid #FFCB61;
+}
+
+.note-color:nth-child(9) {
+    border: 2px solid #9ED3DC;
+}
+
+.note-color:nth-child(10) {
+    border: 2px solid #66D2CE;
+}
+
+.note-color:nth-child(11) {
+    border: 2px solid #EE66A6;
+}
+
+#massag-error {
+    color: #E00000;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 20px;
+    display: none;
+}
+
+#button {
+    width: 500px;
+    margin: auto;
+    display: flex;
+    justify-content: end;
+    gap: 5px;
+}
+
+#add-note,
+#clear-input-button {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#add-note {
+    background-color: #739bf1;
+    border: 2px solid #739bf1;
+
+}
+
+#clear-input-button {
+    background-color: #e57272;
+    border: 2px solid #e57272;
+}
+
+#notes-container {
+    margin: 40px 60px 0 60px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.note {
+    width: 250px;
+    min-height: 200px;
+    padding: 5px;
+    border-radius: 5px;
+    overflow-wrap: break-word;
+    line-height: 25px;
+}
+
+@media screen and (max-width: 768px) {
+    #note-input {
+        width: 80%;
+    }
+
+    #button {
+        width: 80%;
+    }
+
+    #color-options {
+        width: 80%;
+        margin-left: 0;
+        margin-right: auto;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    #notes-container {
+        padding: 15px;
+    }
+}
+@media screen and (max-width: 480px) {
+    .note {
+        width: 100%;
+        min-height: 100px;
+        padding: 12px;
+        font-size: 14px;
+        overflow-wrap: break-word;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    #note-input-container {
+        margin-top: 60px;
+        padding: 0 15px;
+    }
+
+    #title-note {
+        font-size: 30px;
+    }
+
+    #note-input {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    #color-options {
+        width: 100%;
+        gap: 8px;
+        justify-content: center;
+        margin: 10px auto;
+        padding: 0 15px;
+    }
+
+    .note-color {
+        width: 24px;
+        height: 24px;
+        flex-shrink: 0;
+    }
+
+    #button {
+        width: 100%;
+        padding: 0 15px;
+    }
+
+    .note {
+        width: 100%;
+        max-width: 100%;
+        overflow-wrap: break-word;
+    }
+}
+@media screen and (max-width: 768px) {
+    .note {
+        width: 45%;
+        min-height: 120px;
+        padding: 15px;
+    }
+}
