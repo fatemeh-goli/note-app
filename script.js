@@ -17,6 +17,7 @@ function addNoteBox() {
     newNote.addEventListener("click",function(){
         newNote.remove()
     })
+    noteInput.style.backgroundColor = "#FFFCFB";
   }
 }
 noteInput.addEventListener("keydown", function (event) {
